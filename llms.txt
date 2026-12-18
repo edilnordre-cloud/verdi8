@@ -1,6 +1,6 @@
 # Residenza Verdi8
 
-> Nuova costruzione in Classe A in Via Giuseppe Verdi 8, 20861 Brugherio (MB). Quattro unità: due appartamenti, un attico e una villa indipendente. Consegna prevista in 13–14 mesi dall'inizio dei lavori. Progetto ideato, sviluppato e valorizzato da Edilnord RE (consulenza immobiliare); le proposte d'acquisto sono raccolte da Tecnobriantea Immobiliare.
+> Nuova costruzione in Classe A in Via Giuseppe Verdi 8, 20861 Brugherio (MB). Quattro unità: due appartamenti, un attico e una villa indipendente. Consegna prevista in 13-14 mesi dall'inizio dei lavori. Progetto ideato, sviluppato e valorizzato da Edilnord RE (consulenza immobiliare); le proposte d'acquisto sono raccolte da Tecnobriantea Immobiliare.
 
 ## Unità e prezzi
 
@@ -8,6 +8,11 @@
 - [Appartamento B](https://edilnordre-cloud.github.io/verdi8/app-b.html): piano primo, 4 locali, 142 m² commerciali, terrazzo di 58 m², 472.000 € più box a 25.000 €.
 - [Attico](https://edilnordre-cloud.github.io/verdi8/attico.html): piano secondo, 4 locali, 133 m² commerciali, 28 m² di balconi, 430.000 € più box a 30.000 €.
 - [Villa C](https://edilnordre-cloud.github.io/verdi8/villa-c.html): villa indipendente, 4 locali, 188 m² commerciali, giardino privato di 172 m², portici per 43 m² e terrazzo al primo piano di 53 m², 645.000 € con box doppio compreso.
+
+## Le case
+
+- Tutte e quattro le unità hanno 4 locali: 3 camere, 2 bagni, cucina abitabile e soggiorno.
+- Ogni pagina unità ha la planimetria navigabile, con le superfici indicative di ogni stanza.
 
 ## Costruzione
 
@@ -20,4 +25,7 @@
 
 - Visite: WhatsApp o telefono +39 389 0107445
 - Sito del progetto: https://edilnordre-cloud.github.io/verdi8/
-- Edilnord RE: https://www.edilnordre.it
+- Edilnord RE, consulenti di Brugherio, dal 2006: https://www.edilnordre.it
+- Valutazione gratuita di un immobile: https://edilnordre.it/valutazione-immobile-gratuita-brugherio/
+
+Ultimo aggiornamento: 18 dicembre 2026.

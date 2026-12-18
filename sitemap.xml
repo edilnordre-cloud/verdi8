@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://edilnordre-cloud.github.io/verdi8/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://edilnordre-cloud.github.io/verdi8/app-a.html</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://edilnordre-cloud.github.io/verdi8/app-b.html</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://edilnordre-cloud.github.io/verdi8/attico.html</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://edilnordre-cloud.github.io/verdi8/villa-c.html</loc><lastmod>2026-11-10</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://edilnordre-cloud.github.io/verdi8/</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://edilnordre-cloud.github.io/verdi8/images/index_1.jpeg</image:loc></image:image></url>
+  <url><loc>https://edilnordre-cloud.github.io/verdi8/app-a.html</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://edilnordre-cloud.github.io/verdi8/images/app-a_24.jpeg</image:loc></image:image></url>
+  <url><loc>https://edilnordre-cloud.github.io/verdi8/app-b.html</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://edilnordre-cloud.github.io/verdi8/images/app-b_26.jpeg</image:loc></image:image></url>
+  <url><loc>https://edilnordre-cloud.github.io/verdi8/attico.html</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://edilnordre-cloud.github.io/verdi8/images/attico_28.jpeg</image:loc></image:image></url>
+  <url><loc>https://edilnordre-cloud.github.io/verdi8/villa-c.html</loc><lastmod>2026-12-18</lastmod><image:image><image:loc>https://edilnordre-cloud.github.io/verdi8/images/villa-c_30.jpeg</image:loc></image:image></url>
 </urlset>
